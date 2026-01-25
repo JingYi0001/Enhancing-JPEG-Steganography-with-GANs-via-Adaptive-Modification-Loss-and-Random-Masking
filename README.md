@@ -1,10 +1,10 @@
 Enhancing JPEG Steganography with GANs via Adaptive Modification Loss and Random Masking
 
 
-1. 配置train_main.py数据集地址
-2. python train_main.py运行训练程序
+1. Configure the dataset path in train_main.py
+2. Run the training program with python train_main.py
 
-运行环境：
+Environment：
 python3.9
 pytorch 1.12.1
 torchvision 0.13.1
